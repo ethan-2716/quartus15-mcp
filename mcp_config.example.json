@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "quartus15": {
+      "command": "C:\\path\\to\\quartus15-mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\path\\to\\quartus15-mcp\\quartus_mcp_server.py"
+      ],
+      "env": {
+        "QUARTUS_BIN": "C:\\intelFPGA_lite\\15.0\\quartus\\bin64",
+        "QUARTUS_ROOTDIR": "C:\\intelFPGA_lite\\15.0\\quartus",
+        "MODELSIM_BIN": "C:\\intelFPGA_lite\\15.0\\modelsim_ase\\win32aloem"
+      }
+    }
+  }
+}
